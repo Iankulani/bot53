@@ -36,7 +36,8 @@ Educational Mode: When enabled, the tool overlays a real-time packet capture (PC
 
 For network engineers, this feature is invaluable for stress-testing network access control lists (ACLs) and ensuring that ingress filtering (such as BCP 38) is correctly implemented across their infrastructure.
 
-Feature 2: DNS Spoofing Demonstration
+# Feature 2: DNS Spoofing Demonstration
+
 DNS is often referred to as the "phonebook of the internet," yet it remains one of the most vulnerable protocols in the stack. Bot 53 features a dedicated DNS Spoofing Module that demonstrates how an attacker can poison a local cache or respond faster than a legitimate DNS server to redirect traffic.
 
 This module allows users to set up a man-in-the-middle (MITM) environment where they can:
@@ -49,7 +50,8 @@ Analyze DNSSEC validation failures to understand how cryptographic signing preve
 
 The tool visualizes the race condition inherent in DNS spoofing, showing the user how timing and packet injection speed determine success. For students studying the OSCP or CEH curricula, this module provides a hands-on understanding of how DNS poisoning facilitates phishing attacks or internal lateral movement without relying on malware.
 
-Feature 3: Universal Command Interface (Multi-Platform C2)
+# Feature 3: Universal Command Interface (Multi-Platform C2)
+
 What sets Bot 53 apart from traditional network tools is its revolutionary interface layer. Recognizing that modern cybersecurity operations are decentralized, Bot 53 decouples the execution engine from the user interface. The tool acts as a bot (hence the name) that listens for commands across five major communication platforms: Telegram, Discord, WhatsApp, and Slack.
 
 This architecture allows a user to execute complex spoofing commands or DNS attacks from their mobile device while on-site, or collaborate with a team across different time zones without needing direct SSH access to the host machine.
@@ -112,5 +114,6 @@ python bot53.py
 ```
 # Documenation
 
+# Star History
 
 [![Star History Chart](https://api.star-history.com/svg?repos=Iankulani/bot53&type=Date)](https://star-history.com/#Iankulani/bot53&Date)
